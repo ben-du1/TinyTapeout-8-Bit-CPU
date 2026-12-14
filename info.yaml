@@ -20,7 +20,7 @@ project:
     - "project.v"
     - "alu.sv"
     - "control.sv"
-    - "cpu-pkg.sv"
+    - "cpu_pkg.sv"
     - "cpu.sv"
     - "datapath.sv"
     - "dmem.sv"
