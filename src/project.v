@@ -15,13 +15,23 @@ module tt_um_example (
     input  wire       clk,      // clock
     input  wire       rst_n     // reset_n - low to reset
 );
+  wire miso;
 
   // All output pins must be assigned. If not used, assign to 0.
-  assign uo_out  = ui_in + uio_in;  // Example: ou_out is the sum of ui_in and uio_in
-  assign uio_out = 0;
-  assign uio_oe  = 0;
+  assign uio_out = 8'b0;
+  assign uo_out = {miso,7'b0};
+  assign uio_oe = 8'b0;
 
   // List all unused inputs to prevent warnings
-  wire _unused = &{ena, clk, rst_n, 1'b0};
+  wire _unused = &{ena, uio_in, ui_in[7:3]};
+
+  cpu cpu_unit (
+    .rst_n(rst_n),
+    .clk(clk),
+    .miso(miso),
+    .mosi(ui_in[0]),
+    .cs_n(ui_in[1]),
+    .sclk(ui_in[2])
+  );
 
 endmodule

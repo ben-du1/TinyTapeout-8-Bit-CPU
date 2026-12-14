@@ -1,7 +1,7 @@
 # Tiny Tapeout project information
 project:
-  title:        ""      # Project title
-  author:       ""      # Your name
+  title:        "UCLA Digital Tapeout F26 Capstone"      # Project title
+  author:       "Ben Du"      # Your name
   discord:      ""      # Your discord username, for communication and automatically assigning you a Tapeout role (optional)
   description:  ""      # One line description of what your project does
   language:     "Verilog" # other examples include SystemVerilog, Amaranth, VHDL, etc
@@ -18,12 +18,24 @@ project:
   # Don't forget to also update `PROJECT_SOURCES` in test/Makefile.
   source_files:
     - "project.v"
+    - "alu.sv"
+    - "control.sv"
+    - "cpu-pkg.sv"
+    - "cpu.sv"
+    - "datapath.sv"
+    - "dmem.sv"
+    - "imem.sv"
+    - "pc.sv"
+    - "registers.sv"
+    - "spi_shift.sv"
+    - "spi_slave.sv"
+    - "spi_sync.sv"
 
 # The pinout of your project. Leave unused pins blank. DO NOT delete or add any pins.
 # This section is for the datasheet/website. Use descriptive names (e.g., RX, TX, MOSI, SCL, SEG_A, etc.).
 pinout:
   # Inputs
-  ui[0]: ""
+  ui[0]: "MISO"
   ui[1]: ""
   ui[2]: ""
   ui[3]: ""
@@ -33,9 +45,9 @@ pinout:
   ui[7]: ""
 
   # Outputs
-  uo[0]: ""
-  uo[1]: ""
-  uo[2]: ""
+  uo[0]: "MOSI"
+  uo[1]: "CS_N"
+  uo[2]: "SCLK"
   uo[3]: ""
   uo[4]: ""
   uo[5]: ""
