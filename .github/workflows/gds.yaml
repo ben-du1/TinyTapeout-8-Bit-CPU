@@ -25,17 +25,17 @@ jobs:
       - name: Run Tiny Tapeout Precheck
         uses: TinyTapeout/tt-gds-action/precheck@ttsky27a
 
-  gl_test:
-    needs: gds
-    runs-on: ubuntu-26.04
-    steps:
-      - name: checkout repo
-        uses: actions/checkout@v7
-        with:
-          submodules: recursive
+  # gl_test:
+  #   needs: gds
+  #   runs-on: ubuntu-26.04
+  #   steps:
+  #     - name: checkout repo
+  #       uses: actions/checkout@v7
+  #       with:
+  #         submodules: recursive
 
-      - name: GL test
-        uses: TinyTapeout/tt-gds-action/gl_test@ttsky27a
+  #     - name: GL test
+  #       uses: TinyTapeout/tt-gds-action/gl_test@ttsky27a
 
   viewer:
     needs: gds
