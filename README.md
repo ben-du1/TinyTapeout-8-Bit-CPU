@@ -8,6 +8,7 @@ A single-cycle, Harvard-architecture 8-bit CPU with a custom ISA designed for UC
 
 ### GDS Viewer
 - http://projects.benjamindu.com/TinyTapeout-8-Bit-CPU/
+- See `GDS_logs.zip` for full PnR logs
 
 ### Table of Contents
 
