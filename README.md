@@ -1,9 +1,8 @@
 # 8-Bit CPU - Team Wengus
-<img width="591" height="799" alt="DT_8_BIT drawio" src="https://github.com/user-attachments/assets/13c0dc08-b442-4954-a7e0-d3a02cc4d12c" />
 
-This is a single-cycle, Harvard-architecture 8-bit CPU with a custom ISA designed for UCLA Digital Tapeout F26 Capstone. It has four 8-bit registers with an accumulator (A), an 8-byte instruction memory loaded over SPI, a 4-byte data memory, and 15 instructions across 5 classes: ALU, memory, set-immediate, move and branch. It fits in one Tiny Tapeout tile and meets timing at 50 MHz.
+A single-cycle, Harvard-architecture 8-bit CPU with a custom ISA designed for UCLA Digital Tapeout F26 Capstone. It has four 8-bit registers with an accumulator (A), an 8-byte instruction memory loaded over SPI, a 4-byte data memory, and 15 instructions across 5 classes: ALU, memory, set-immediate, move and branch. It fits in one Tiny Tapeout tile and meets timing at 50 MHz.
 
-### Credits:
+### Credits
 - Ben Du (ISA & Architecture Design, CPU & SPI Slave Code, Physical Design)
 - Insert name here with contribution
 
