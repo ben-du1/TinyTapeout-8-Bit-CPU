@@ -1,4 +1,5 @@
-# 8-Bit CPU - Team Wengus
+# 8-Bit CPU Tiny Tapeout Project
+### Team Wengus
 
 <img width="1610" height="1116" alt="8bitcpugdsrender" src="https://github.com/user-attachments/assets/415a6950-6230-4957-9c41-5496a460e74b" />
 
